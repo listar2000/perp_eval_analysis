@@ -1,0 +1,8 @@
+# data files
+data/*.csv
+data/*.parquet
+
+# virtual env
+venv/
+
+__pycache__/
